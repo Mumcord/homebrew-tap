@@ -1,9 +1,9 @@
 cask "mumcord" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.11.0"
-  sha256 arm:   "96679cf1b99bbf9433beb878748f7cbf84ddbcc5627f96440e8a340c8b34dbbc",
-         intel: "c58dd97f2385b7ec81e9fed1d33865da6445b252d8f6f9e2b6915497998f99bb"
+  version "0.12.0"
+  sha256 arm:   "e9f196f6145fbd7f89e5034ce0a832672386527ce8824e3ea830b670b8429268",
+         intel: "11a724bae0cbb7f5a602550bb96ca09b36c5c848aa66b6efdb8d946979c61786"
 
   url "https://github.com/Mumcord/mumcord/releases/download/v#{version}/Mumcord_#{version}_#{arch}.dmg",
       verified: "github.com/Mumcord/mumcord/"
