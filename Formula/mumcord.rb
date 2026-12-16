@@ -12,12 +12,12 @@ class Mumcord < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/Mumcord/mumcord/releases/download/v0.13.0/Mumcord_0.13.0_amd64.AppImage"
-      sha256 "9ecd691b737d1e7fc5afcd2eae12f328ba435dc807f52b722c9ac1758cd7989b"
+      url "https://github.com/Mumcord/mumcord/releases/download/v0.14.0/Mumcord_0.14.0_amd64.AppImage"
+      sha256 "6dcc7ee4a649545d36c2bbfbf93a0e9e59cd810f240f5c98df323ae2449045ad"
     end
     on_arm do
-      url "https://github.com/Mumcord/mumcord/releases/download/v0.13.0/Mumcord_0.13.0_aarch64.AppImage"
-      sha256 "ae06d4a2e1cb7c6ff0f8a377b60d43fe1ab32d343413966e063e26c154192238"
+      url "https://github.com/Mumcord/mumcord/releases/download/v0.14.0/Mumcord_0.14.0_aarch64.AppImage"
+      sha256 "387384b3afbc54f8ff5cc7e1bae737bc0300c8f516a3c057d32d0e9c8475f4a6"
     end
   end
 
